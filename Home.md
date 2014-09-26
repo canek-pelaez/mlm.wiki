@@ -1,9 +1,6 @@
 # Music Library Maintainer
 
-MLM stands for Music Library Maintainer, and is a collection of
-small utilities itended to, as its name implies, maintain a music
-library. It does so by reading and writting a subset of Id3v2.4.0
-tags, hencefort refered as the "standard tags".
+MLM stands for Music Library Maintainer, and is a collection of small utilities itended to, as its name implies, maintain a music library. It does so by reading and writting a subset of Id3v2.4.0 tags, hencefort refered as the "standard tags".
 
 ## Standard tags
 
@@ -26,19 +23,14 @@ The standard tags are:
 
 The utilities are:
 
-* `mlm`: A GNOME 3 program to edit standard tags, and perhaps playing
-  or reencoding the file containing them.
+* `mlm`: A GNOME 3 program to edit standard tags, and perhaps playing or reencoding the file containing them.
 
-* `mlm-accommodator`: Acommodates an MP3 file in a standard
-  hierarchical location.
+* `mlm-accommodator`: Acommodates an MP3 file in a standard hierarchical location.
 
-* `mlm-analyze`: Analyzes all the Id3v2.4.0 tags (not only the
-  standard ones) in an MP3 file.
+* `mlm-analyze`: Analyzes all the Id3v2.4.0 tags (not only the standard ones) in an MP3 file.
 
-* `mlm-copy-tags`: Copies the standard tags from an MP3 file to
-  another.
+* `mlm-copy-tags`: Copies the standard tags from an MP3 file to another.
 
-* `mlm-tags`: Command line tool to modify or print the standard tags
-  of a file or group of files.
+* `mlm-tags`: Command line tool to modify or print the standard tags of a file or group of files.
 
 * `mlm-verify`: Verifies that an MP3 file follows the MLM standard.
