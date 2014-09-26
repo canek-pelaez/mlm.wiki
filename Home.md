@@ -23,14 +23,23 @@ The standard tags are:
 
 The utilities are:
 
-* `mlm`: A GNOME 3 program to edit standard tags, and perhaps playing or reencoding the file containing them.
+* `mlm`: A GNOME 3 program to edit standard tags, and perhaps playing
+  or reencoding the file containing them.
 
-* `mlm-accommodator`: Acommodates an MP3 file in a standard hierarchical location.
+* `mlm-accommodator`: Command line tool to acommodate an MP3 file in a
+  standard hierarchical location.
 
-* `mlm-analyze`: Analyzes all the Id3v2.4.0 tags (not only the standard ones) in an MP3 file.
+* `mlm-analyze`: Command line tool to analyze all the Id3v2.4.0 tags
+  (not only the standard ones) in an MP3 file.
 
-* `mlm-copy-tags`: Copies the standard tags from an MP3 file to another.
+* `mlm-copy-tags`: Command line tool to copy the standard tags from an
+  MP3 file to another.
 
-* `mlm-tags`: Command line tool to modify or print the standard tags of a file or group of files.
+* `mlm-tags`: Command line tool to modify or print the standard tags
+  of a file or group of files.
 
-* `mlm-verify`: Verifies that an MP3 file follows the MLM standard.
+* `mlm-verify`: Command lin tool to verify that an MP3 file follows
+  the MLM standard.
+
+All the command line utilities accept a `--help` argument that
+explains how to use it, and include man pages.
