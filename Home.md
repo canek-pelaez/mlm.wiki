@@ -46,4 +46,4 @@ explains how to use it, and include man pages.
 
 ## Screenshot
 
-![MLM Screenshot](https://raw.githubusercontent.com/canek-pelaez/projects-screenshots/master/mlm/mlm.png)
+![MLM Screenshot](https://aztlan.fciencias.unam.mx/gitlab/canek/mlm/uploads/b267c8494be1ca1e8425a31997ea2559/mlm-screenshot.png)
